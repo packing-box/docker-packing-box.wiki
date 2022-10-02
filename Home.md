@@ -1,0 +1,1 @@
+This wiki provides some additional resources such as scripts that were used for some specific purposes (e.g. making lists of what are to be considered as standard section names for multiple executable formats).
